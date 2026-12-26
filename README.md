@@ -1,6 +1,22 @@
-# Music NFT Platform
+<h1 align="center">Music NFT Platform</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Music NFT Platform banner: a Next.js and Solana app for minting music NFTs, registering copyrights, and managing ownership" width="100%">
+</p>
+<p align="center">
+  <img alt="Next.js 14.0.4" src="https://img.shields.io/badge/Next.js-14.0.4-000000?style=for-the-badge&logo=nextdotjs&logoColor=white">
+  <img alt="Solana 1.17.0" src="https://img.shields.io/badge/Solana-1.17.0-9945FF?style=for-the-badge&logo=solana&logoColor=white">
+  <img alt="Pinata IPFS" src="https://img.shields.io/badge/Pinata-IPFS-6B8AFD?style=for-the-badge">
+  <img alt="TypeScript 5" src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white">
+  <a href="#license"><img alt="MIT license stated in README; no LICENSE file present" src="https://img.shields.io/badge/license-MIT%20%28README%29-green?style=for-the-badge"></a>
+</p>
 
 A decentralized platform for creating and managing music NFTs on the Solana blockchain. This platform enables artists to mint NFTs for their music, register copyrights, and manage ownership.
+
+## 🧭 How it works
+
+<p align="center">
+  <img src="assets/flow.svg" alt="Flow: an artist uploads music and a certificate, Pinata stores files on IPFS, the client builds a Solana transaction, and the program stores and updates music NFT metadata." width="100%">
+</p>
 
 ## Architecture Overview
 ```mermaid
@@ -77,7 +93,7 @@ sequenceDiagram
 1. **Prerequisites**
    ```bash
    # Install Solana CLI tools
-   sh -c "$(curl -sSfL https://release.solana.com/v1.17.0/install)"
+   sh -c "$(curl -sSfL https://release.anza.xyz/stable/install)"
    
    # Install dependencies
    cd app
@@ -240,4 +256,4 @@ export function NFTForm() {
 
 ## License
 
-This project is licensed under the MIT License.
+The project is licensed under the MIT License. No separate `LICENSE` file is present in this repository.
